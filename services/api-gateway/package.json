@@ -17,6 +17,6 @@
     "node-fetch": "^3.3.2"
   },
   "devDependencies": {
-    "eslint": "^9.39.2"
+    "eslint": "^10.2.1"
   }
 }
